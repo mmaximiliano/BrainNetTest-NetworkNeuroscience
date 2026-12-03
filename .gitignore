@@ -1,0 +1,7 @@
+.DS_Store
+.Rhistory
+.RData
+/paper-smoke/
+/paper-rerun/
+datos_ABIDE/
+public_time_series/

@@ -1,0 +1,182 @@
+{
+  "summary": [
+    {
+      "network": "largest correlations",
+      "n_ASD": 374,
+      "n_TD": 442,
+      "B": 5000,
+      "p_combined": 0.000399920015996801,
+      "s_star_combined": 205,
+      "p_original": 0.0001999600079984,
+      "s_star_original": 224,
+      "p_minP": 0.000599880023995201,
+      "BH_edges": 18,
+      "BH_in_critical": 18,
+      "NBS05_edges": 623,
+      "NBS05_comp": 1,
+      "NBS01_edges": 194,
+      "NBS01_comp": 1,
+      "NBS001_edges": 44,
+      "NBS001_comp": 1,
+      "NBS01_in_critical": 188,
+      "negctrl_R": 200,
+      "negctrl_sig_combined": 9,
+      "negctrl_sig_original": 12,
+      "negctrl_BH_any": 3,
+      "_row": "pos"
+    },
+    {
+      "network": "smallest correlations",
+      "n_ASD": 374,
+      "n_TD": 442,
+      "B": 5000,
+      "p_combined": 0.000399920015996801,
+      "s_star_combined": 182,
+      "p_original": 0.000799840031993601,
+      "s_star_original": 230,
+      "p_minP": 0.0001999600079984,
+      "BH_edges": 61,
+      "BH_in_critical": 61,
+      "NBS05_edges": 753,
+      "NBS05_comp": 1,
+      "NBS01_edges": 278,
+      "NBS01_comp": 1,
+      "NBS001_edges": 89,
+      "NBS001_comp": 1,
+      "NBS01_in_critical": 181,
+      "negctrl_R": 200,
+      "negctrl_sig_combined": 9,
+      "negctrl_sig_original": 7,
+      "negctrl_BH_any": 5,
+      "_row": "neg"
+    }
+  ],
+  "top": {
+    "pos": [
+      {
+        "network": "pos",
+        "region": "Temporal_Mid_R",
+        "critical_edges": 17
+      },
+      {
+        "network": "pos",
+        "region": "Temporal_Mid_L",
+        "critical_edges": 14
+      },
+      {
+        "network": "pos",
+        "region": "Rectus_R",
+        "critical_edges": 12
+      },
+      {
+        "network": "pos",
+        "region": "Precuneus_R",
+        "critical_edges": 12
+      },
+      {
+        "network": "pos",
+        "region": "Frontal_Med_Orb_L",
+        "critical_edges": 11
+      },
+      {
+        "network": "pos",
+        "region": "Frontal_Med_Orb_R",
+        "critical_edges": 11
+      },
+      {
+        "network": "pos",
+        "region": "Temporal_Inf_R",
+        "critical_edges": 11
+      },
+      {
+        "network": "pos",
+        "region": "Frontal_Sup_Medial_R",
+        "critical_edges": 10
+      },
+      {
+        "network": "pos",
+        "region": "Frontal_Sup_L",
+        "critical_edges": 8
+      },
+      {
+        "network": "pos",
+        "region": "Postcentral_R",
+        "critical_edges": 8
+      },
+      {
+        "network": "pos",
+        "region": "Cerebelum_Crus1_R",
+        "critical_edges": 8
+      },
+      {
+        "network": "pos",
+        "region": "Rectus_L",
+        "critical_edges": 7
+      }
+    ],
+    "neg": [
+      {
+        "network": "neg",
+        "region": "Thalamus_R",
+        "critical_edges": 23
+      },
+      {
+        "network": "neg",
+        "region": "Temporal_Pole_Mid_R",
+        "critical_edges": 20
+      },
+      {
+        "network": "neg",
+        "region": "Thalamus_L",
+        "critical_edges": 17
+      },
+      {
+        "network": "neg",
+        "region": "Postcentral_L",
+        "critical_edges": 11
+      },
+      {
+        "network": "neg",
+        "region": "Postcentral_R",
+        "critical_edges": 10
+      },
+      {
+        "network": "neg",
+        "region": "Cuneus_L",
+        "critical_edges": 9
+      },
+      {
+        "network": "neg",
+        "region": "SupraMarginal_L",
+        "critical_edges": 8
+      },
+      {
+        "network": "neg",
+        "region": "Putamen_R",
+        "critical_edges": 8
+      },
+      {
+        "network": "neg",
+        "region": "Pallidum_L",
+        "critical_edges": 8
+      },
+      {
+        "network": "neg",
+        "region": "Pallidum_R",
+        "critical_edges": 8
+      },
+      {
+        "network": "neg",
+        "region": "Temporal_Pole_Mid_L",
+        "critical_edges": 8
+      },
+      {
+        "network": "neg",
+        "region": "Frontal_Med_Orb_L",
+        "critical_edges": 7
+      }
+    ]
+  },
+  "q10_nonneg": 349,
+  "n": 816
+}

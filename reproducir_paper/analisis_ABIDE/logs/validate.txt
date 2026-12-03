@@ -1,0 +1,8 @@
+pos combined package: p = 0.6866, 0 edges | bnt_strata: p = 0.6866, 0 edges | same edges: TRUE
+pos original package: p = 0.5030, 0 edges | bnt_strata: p = 0.5030, 0 edges | same edges: TRUE
+neg combined package: p = 0.3653, 0 edges | bnt_strata: p = 0.3653, 0 edges | same edges: TRUE
+neg original package: p = 0.2355, 0 edges | bnt_strata: p = 0.2355, 0 edges | same edges: TRUE
+site pos combined package: p = 0.0033, 845 edges | bnt_strata: p = 0.0033, 845 edges | same edges: TRUE
+site pos original package: p = 0.0033, 882 edges | bnt_strata: p = 0.0033, 882 edges | same edges: TRUE
+site neg combined package: p = 0.0033, 829 edges | bnt_strata: p = 0.0033, 829 edges | same edges: TRUE
+site neg original package: p = 0.0033, 905 edges | bnt_strata: p = 0.0033, 905 edges | same edges: TRUE

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript and record the Git commit you used."
+title: "Reproduction materials for BrainNetTest: Detecting and Localizing Differences Between Populations of Brain Networks"
+type: software
+authors:
+  - family-names: Martino
+    given-names: Maximiliano
+    orcid: "https://orcid.org/0000-0002-2437-4387"
+  - family-names: Fraiman
+    given-names: Daniel
+    orcid: "https://orcid.org/0000-0002-0482-9137"
+repository-code: "https://github.com/mmaximiliano/BrainNetTest-NetworkNeuroscience"

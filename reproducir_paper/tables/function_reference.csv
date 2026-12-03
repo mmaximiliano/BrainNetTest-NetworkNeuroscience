@@ -1,0 +1,18 @@
+object,method_class,description
+identify_critical_links,,Iterative edge identification with prefix-sum optimization
+compute_test_statistic,,Compute the global test statistic T for graph populations
+global_test,,"Permutation test of the null hypothesis with the combined criterion or T alone. Returns observed T, its p-value and the null distribution."
+compute_central_graph,,Element-wise mean of adjacency matrices within a group
+compute_distance,,Manhattan (L1) distance between a graph and a central graph
+compute_edge_frequencies,,Edge counts and proportions across populations
+compute_edge_pvalues,,"Marginal p-values per edge (Fisher, chi-squared or proportions test)"
+rank_edges,,Order edges by ascending p-value
+generate_random_graph,,Erdős–Rényi random graph generation
+generate_community_graph,,Stochastic block model graph with community structure
+generate_category_graphs,,Population of graphs with a common community structure
+get_critical_nodes,,Extract unique nodes involved in critical edges with degree counts
+plot_critical_edges,,Multi-panel visualization of per-population central graphs with critical edges overlaid
+print,global_test,"Populations compared, observed T and permutation p-value"
+print,critical_links,"Compact report of populations, global test and critical set"
+summary,critical_links,"Adds the call, analysis settings and node-level ranking"
+plot,critical_links,Method interface to plot_critical_edges()
