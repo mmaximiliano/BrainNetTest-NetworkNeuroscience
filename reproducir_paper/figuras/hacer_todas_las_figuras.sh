@@ -7,7 +7,7 @@ if [[ $# -gt 1 || ($# -eq 1 && "$1" != "--simulations-only") ]]; then
 fi
 cd "$(dirname "$0")"
 for s in fig_schematic.R fig_isolated.R fig_block.R figure3_blocks_heatmap.R fig_random.R \
-         si_null.R si_sweep.R si_curves.R fig_summary.R fig_small_n.R si_worked_example.R \
+         si_null.R si_sweep.R fig_small_n.R si_worked_example.R \
          make_combined_test.R; do
   echo "== $s"; Rscript "$s" > /dev/null
 done

@@ -1,4 +1,4 @@
-# Muestras más chicas: n = 20, 50 y 100 redes por grupo (sección S7.6 del suplementario)
+# Muestras más chicas (Figura S10, sección S7.3 del suplementario)
 
 Se repiten los tres ejemplos del paper con menos redes por grupo. Los modelos y los ajustes son los mismos que en el paper (`common.R`):
 

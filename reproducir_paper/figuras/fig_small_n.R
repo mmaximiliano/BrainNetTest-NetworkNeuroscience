@@ -1,5 +1,5 @@
 ## =============================================================================
-## fig_small_n.R -- Supporting Information figure: the three examples with
+## fig_small_n.R -- Supporting Information Figure S10: the three examples with
 ## n = 20, 50 and 100 graphs per group. (A) probability of declaring that the
 ## populations differ at one alternative per example (Example 1: K = 8, p1 = 0.45;
 ## Example 2: intra-frontal probability 0.62; Example 3: lambda_F = 1.35, 64

@@ -86,6 +86,8 @@ for p in 0.30 0.35 0.40 0.45; do run figura_aristas_azar run_power.R 8 "$p"; don
 for p in 0.27 0.30 0.33 0.36; do run figura_aristas_azar run_power.R 32 "$p"; done
 run figura_aristas_azar analyze_ident.R
 run figura_aristas_azar analyze_power.R
+cp "$source_dir/summarize_scenario_power.R" "$out/"
+run . summarize_scenario_power.R
 
 # Small samples. Each n=20,50 null contains a second independent batch.
 while read -r model null detection identification; do

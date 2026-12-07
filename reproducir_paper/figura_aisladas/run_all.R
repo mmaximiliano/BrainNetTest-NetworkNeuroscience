@@ -11,7 +11,7 @@
 ##   results_quick/ to check that everything works.
 ## Time with QUICK <- FALSE: about 4.5 h on one core (a 128-node simulation
 ## takes ~17 s). Interrupted runs resume where they stopped.
-## Requirements: R >= 4.0, BrainNetTest 0.2.2, igraph, ggplot2, patchwork.
+## Study environment: BrainNetTest 0.3.0 and igraph.
 ## =============================================================================
 QUICK   <- FALSE
 RES_DIR <- if (QUICK) "results_quick" else "results"
@@ -29,5 +29,5 @@ for (i in seq_len(nrow(grid))) {
       sprintf("N=%d nodes=%d K=%d P1=%.1f\n", g$N, g$nodes, g$K, g$P1))
   if (system2(rscript, args, stdout = FALSE) != 0) stop("run_isolated.R failed: ", paste(args[-1], collapse = " "))
 }
-if (!QUICK && system2(rscript, "figure_isolated_bh.R") != 0) stop("figure_isolated_bh.R failed")
+if (!QUICK && system2(rscript, "summarize_identification.R") != 0) stop("summarize_identification.R failed")
 cat("Completed the isolated-edge study in", RES_DIR, "\n")

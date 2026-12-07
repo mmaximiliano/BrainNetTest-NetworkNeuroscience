@@ -36,14 +36,15 @@ Rscript run_abide.R pos 5000
 Rscript run_abide.R neg 5000
 Rscript run_negcontrol.R pos 200 1000
 Rscript run_negcontrol.R neg 200 1000
-Rscript sens_unrestricted.R
 Rscript make_outputs.R
 Rscript render_cached.R
 ```
 
-For each participant, `common.R` computes the Pearson correlation matrix and retains 667 of 6,670 undirected edges in each network. The main analyses use 5,000 within-site permutations with seeds 2026101 and 2026102. The combined p-value is 2/5,001 for both networks. Fisher with Benjamini–Hochberg adjustment at 0.05 selects 18 and 61 edges. NBS at primary threshold 0.01 selects 194 and 278. The negative controls use 200 within-site relabelings per network and 1,000 permutations per relabeling. The archived combined test rejected in nine relabelings per network.
+For each participant, `common.R` computes the Pearson correlation matrix and retains 667 of 6,670 undirected edges in each network. The analyses use 5,000 within-site permutations with seeds 2026101 and 2026102. Both networks gave a combined p-value of 2/5,001. Fisher with Benjamini–Hochberg adjustment at 0.05 selects 18 and 61 edges, all in the respective critical sets. NBS at primary threshold 0.01 selects 194 and 278 edges, of which 188 and 181 belong to the critical sets. The negative controls use 200 within-site relabelings per network and 1,000 permutations per relabeling. The combined test rejected in 9 of 200 relabelings (4.5%) in each network.
 
-`make_outputs.R` regenerates both ranked edge lists, the degree rankings, `abide_summary.csv`, the manuscript numbers in `numbers.json`, and Figure 7. It uses the participant time series to compute how many participants have a nonnegative 10th percentile of correlations (349 of 816). `sens_unrestricted.R` writes the unrestricted-permutation sensitivity results. Exact edge ranks and intermediate path values can differ across R and BLAS versions when floating-point calculations split ties.
+`make_outputs.R` regenerates both ranked edge lists, the degree rankings, `abide_summary.csv`, the manuscript numbers in `numbers.json`, and Figure 7. The 10% smallest correlations were all negative in 467 of the 816 participants. The other 349 had a nonnegative 10th percentile in `numbers.json`.
+
+`validate.R` checks the unrestricted-permutation implementation against BrainNetTest 0.3.0 on subsets of the cohort, comparing initial p-values and critical edge sets under each stopping criterion. The results are in [the validation log](logs/validate.txt). Exact edge ranks and intermediate path values can differ across R and BLAS versions when floating-point calculations split ties.
 
 ## Data citation
 

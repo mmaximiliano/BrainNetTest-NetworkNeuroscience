@@ -65,7 +65,7 @@ BrainNetTest, minP y Fisher + BH no dependen de cómo están dispuestas las aris
 
 La NBS sí gana cuando las aristas alteradas forman componentes, aunque sigue declarando muchas aristas de fondo.
 
-Con K = 32, el test global T es el más potente, y el combinado lo sigue de cerca. Como séptimo escenario del resumen (Figura S12), el combinado conserva el 96% de la potencia del mejor test.
+Con K = 32, el test global T tiene la mayor potencia media sobre las cuatro alternativas simuladas. El criterio combinado alcanza el 96% de esa potencia en la comparación de siete escenarios del artículo. [Resultados por escenario y método](../scenario_power.csv)
 
 ## Versión 8
 
